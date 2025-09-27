@@ -1,0 +1,40 @@
+{
+  "name": "testathonlive_lonewolf789",
+  "version": "1.0.0",
+  "description": "Playwright test suite for Testathon Live e-commerce platform",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "npm update browserstack-node-sdk",
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:chrome": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:safari": "npx playwright test --project=webkit",
+    "test:functional": "npx playwright test tests/functional-tests/",
+    "test:e2e": "npx playwright test tests/e2e-tests/",
+    "test:ui-tests": "npx playwright test tests/ui-tests/",
+    "test:cart": "npx playwright test tests/functional-tests/cart/",
+    "test:orders": "npx playwright test tests/functional-tests/orders/",
+    "test:products": "npx playwright test tests/functional-tests/products/",
+    "test:auth": "npx playwright test tests/functional-tests/signin/",
+    "test:favorites": "npx playwright test tests/functional-tests/favorites/",
+    "test:browserstack": "npx playwright test --config=browserstack.yml",
+    "test:report": "npx playwright show-report",
+    "test:install": "npx playwright install",
+    "test:install-deps": "npx playwright install-deps",
+    "test:codegen": "npx playwright codegen https://testathon.live",
+    "test:list": "npx playwright test --list",
+    "test:update-snapshots": "npx playwright test --update-snapshots"
+  },
+  "keywords": ["playwright", "testing", "e2e", "automation", "testathon"],
+  "author": "Testathon Team",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0",
+    "browserstack-node-sdk": "^1.41.1"
+  }
+}
